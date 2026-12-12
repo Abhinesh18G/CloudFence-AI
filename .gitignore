@@ -1,0 +1,40 @@
+# Python environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.db-wal
+*.db-shm
+
+# Backups
+*.bak*
+*.bak*
+
+# Temporary patch folders
+patch_temp/
+security_patch_temp/
+validation_patch_temp/
+
+# Generated experiment results
+results/*.json
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Preliminary experiment reports
+results/concurrent_replay_stress_20261212_110025.md
+results/concurrent_replay_stress_20261212_110208.md

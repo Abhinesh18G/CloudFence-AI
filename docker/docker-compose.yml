@@ -1,0 +1,11 @@
+# Run from the project root:  docker compose -f docker/docker-compose.yml up --build
+services:
+  api:
+    build: { context: .., dockerfile: docker/Dockerfile }
+    ports: ["8000:8000"]
+    environment:
+      CLOUDFENCE_DB: /data/cloudfence.db
+      CLOUDFENCE_SECRET: change-me-to-a-long-random-string
+    volumes: ["cf_data:/data"]
+volumes:
+  cf_data:

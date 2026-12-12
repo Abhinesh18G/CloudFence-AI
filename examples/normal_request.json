@@ -1,0 +1,10 @@
+{
+  "operation": "create_storage_bucket",
+  "request_id": "REQ101",
+  "timestamp": "2026-01-01T10:00:00Z",
+  "trace_id": "trace-aaa",
+  "account_id": "acc-001",
+  "project_id": "A",
+  "resource_type": "Storage Bucket",
+  "region": "Mumbai"
+}
